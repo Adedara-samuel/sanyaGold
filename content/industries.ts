@@ -23,7 +23,7 @@ export const industries: Industry[] = [
     featured: true,
     headline: "Clear numbers and a plan for growth",
     description:
-      "Monthly books, proactive tax planning and practical advice for owner-operated businesses across Minnesota, from first hire to fifty employees.",
+      "Monthly books, proactive tax planning and practical advice for owner-operated businesses, from first hire to fifty employees.",
     points: [
       "Monthly book-keeping and reporting",
       "Quarterly tax planning and estimates",

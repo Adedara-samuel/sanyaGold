@@ -20,7 +20,7 @@ export default async function BlogPage() {
       <PageHero
         eyebrow="Blog"
         title="Guides and insights"
-        description="Short, practical reads on tax, compliance and running a healthy organization in Minnesota."
+        description="Short, practical reads on tax, compliance and running a healthy organization."
       />
       <section className="container-page pb-20" aria-label="Articles">
         <QueryBoundary className="h-96">

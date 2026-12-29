@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { motion, useReducedMotion } from "motion/react";
-import { ArrowUpRight, CalendarCheck, CheckCircle2, FileCheck2, MapPin } from "lucide-react";
+import { ArrowUpRight, Building2, CalendarCheck, CheckCircle2, FileCheck2 } from "lucide-react";
 import { FirmMark } from "@/components/firms/firm-mark";
 import { LogoMark } from "@/components/layout/logo";
 import { CtaButtons } from "@/components/shared";
@@ -10,7 +10,7 @@ import { displayName, firmHref, firms } from "@/content/firms";
 
 const headline = [
   "Accounting, tax and advisory",
-  "that helps Minnesota non-profits",
+  "that helps non-profits",
   "and small businesses grow with confidence.",
 ];
 
@@ -33,8 +33,8 @@ export function Hero() {
             {...item(0)}
             className="inline-flex items-center gap-2 rounded-full border bg-card/70 px-3.5 py-1.5 text-xs font-medium text-muted-foreground backdrop-blur"
           >
-            <MapPin className="size-3.5 text-gold-ink" aria-hidden="true" />
-            Two independent Minnesota firms · Non-profits &amp; small businesses
+            <Building2 className="size-3.5 text-gold-ink" aria-hidden="true" />
+            Two independent firms · Non-profits &amp; small businesses
           </motion.p>
 
           <h1 id="hero-title" className="mt-6 text-4xl leading-[1.08] font-semibold sm:text-5xl lg:text-[3.6rem]">

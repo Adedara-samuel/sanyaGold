@@ -27,7 +27,7 @@ export const faqGroups: FaqGroup[] = [
       {
         question: "Who do you work with?",
         answer:
-          "We focus on Minnesota non-profits, small businesses and professional services firms. We also support clients with activity in other states.",
+          "We work with non-profits, small businesses and professional services firms. We also support clients with activity in other states.",
       },
       {
         question: "Do we need to meet in person?",

@@ -40,7 +40,7 @@ const playfair = Playfair_Display({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: `${siteConfig.name} | Accounting, Tax & Advisory for Minnesota Non-profits & Small Businesses`,
+    default: `${siteConfig.name} | Accounting, Tax & Advisory for Non-profits & Small Businesses`,
     template: `%s | ${siteConfig.name}`,
   },
   description: siteConfig.description,

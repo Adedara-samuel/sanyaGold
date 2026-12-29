@@ -66,7 +66,7 @@ export function ServiceDetail({ slug }: { slug: string }) {
               <span className="grid size-12 place-items-center rounded-2xl bg-accent-soft text-gold-ink">
                 <Icon className="size-5.5" aria-hidden="true" />
               </span>
-              <p className="eyebrow">Minnesota {service.shortTitle}</p>
+              <p className="eyebrow">{service.shortTitle}</p>
             </div>
             <h1 className="mt-5 text-4xl leading-tight font-semibold sm:text-5xl">{service.title}</h1>
             {service.announcement && (

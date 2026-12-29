@@ -8,9 +8,9 @@ export const siteConfig = {
   // Website brand. The two independent firms are described in content/firms.ts.
   name: "Sanyagold",
   legalName: "Sanyagold Accounting, Advisory and Consulting Services",
-  tagline: "Accounting, tax and advisory for Minnesota non-profits and small businesses",
+  tagline: "Accounting, tax and advisory for non-profits and small businesses",
   description:
-    "Two independent, complementary Minnesota firms: Sanyagold Accounting, Advisory and Consulting Services for book-keeping, payroll, HR and business advisory, and W O Oyebamiji CPA LLC for tax, audit, review and attestation.",
+    "Two independent, complementary firms: Sanyagold Accounting, Advisory and Consulting Services for book-keeping, payroll, HR and business advisory, and W O Oyebamiji CPA LLC for tax, audit, review and attestation.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.sanyagold.com",
 
   contact: {

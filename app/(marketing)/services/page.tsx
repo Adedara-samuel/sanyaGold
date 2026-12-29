@@ -13,7 +13,7 @@ import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Services",
   description:
-    "Book-keeping, payroll, HR and business advisory from Sanyagold, plus tax, audit, review and attestation from W O Oyebamiji CPA LLC, for Minnesota non-profits and small businesses.",
+    "Book-keeping, payroll, HR and business advisory from Sanyagold, plus tax, audit, review and attestation from W O Oyebamiji CPA LLC, for non-profits and small businesses.",
   path: "/services",
 });
 
@@ -62,7 +62,7 @@ export default async function ServicesPage() {
             ))}
           </Stagger>
           <Reveal className="mt-10 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-muted-foreground">
-            {["No long-term contracts required", "Fixed, transparent fees", "Serving clients across Minnesota"].map(
+            {["No long-term contracts required", "Fixed, transparent fees", "Virtual or in-person meetings"].map(
               (point) => (
                 <span key={point} className="inline-flex items-center gap-2">
                   <CheckCircle2 className="size-4 text-success" aria-hidden="true" />
